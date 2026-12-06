@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #070709;
+  --foreground: #f4f4f5;
+  --surface: #111116;
+  --surface-elevated: #18181f;
+  --neon-lime: #ccff00;
+  --neon-cyan: #00f0ff;
+  --neon-pink: #ff2e93;
+  --neon-violet: #a855f7;
+  --border-ink: #27272f;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-neon-lime: var(--neon-lime);
+  --color-neon-cyan: var(--neon-cyan);
+  --color-neon-pink: var(--neon-pink);
+  --color-neon-violet: var(--neon-violet);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.brutal-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.brutal-shadow-lime {
+  box-shadow: 5px 5px 0px 0px #ccff00;
+}
+
+.brutal-shadow-cyan {
+  box-shadow: 5px 5px 0px 0px #00f0ff;
+}
+
+.brutal-shadow-pink {
+  box-shadow: 5px 5px 0px 0px #ff2e93;
+}
+
+.brutal-shadow-violet {
+  box-shadow: 5px 5px 0px 0px #a855f7;
+}
+
+.brutal-shadow-ink {
+  box-shadow: 5px 5px 0px 0px #000000;
+}
+
+.brutal-shadow-white {
+  box-shadow: 4px 4px 0px 0px #f4f4f5;
 }
